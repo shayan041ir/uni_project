@@ -1,0 +1,1 @@
+{% extends 'shop/base.html' %}{% block title %}خطای {{ code }} | دست‌آهنین{% endblock %}{% block content %}<section class="auth-wrap"><div class="form-card payment-card"><span class="eyebrow">خطای {{ code }}</span><h1>کمی مکث کردیم</h1><p>{{ message }}</p><a class="button button-primary full" href="{% url 'home' %}">بازگشت به خانه</a></div></section>{% endblock %}

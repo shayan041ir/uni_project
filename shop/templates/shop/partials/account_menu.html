@@ -1,0 +1,7 @@
+<aside class="account-menu" aria-label="منوی حساب کاربری">
+  <a class="{% if request.resolver_match.url_name == 'account' %}active{% endif %}" href="{% url 'account' %}">نمای کلی</a>
+  <a class="{% if request.resolver_match.url_name == 'orders' or request.resolver_match.url_name == 'order_detail' %}active{% endif %}" href="{% url 'orders' %}">سفارش‌های من</a>
+  <a class="{% if request.resolver_match.url_name == 'wishlist' %}active{% endif %}" href="{% url 'wishlist' %}">علاقه‌مندی‌ها</a>
+  <a class="{% if request.resolver_match.url_name == 'tickets' or request.resolver_match.url_name == 'ticket_detail' %}active{% endif %}" href="{% url 'tickets' %}">تیکت‌های پشتیبانی</a>
+  <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button type="submit">خروج از حساب</button></form>
+</aside>
